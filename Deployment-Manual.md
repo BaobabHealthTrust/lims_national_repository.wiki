@@ -42,11 +42,11 @@ This manual details the requirements and setup for the Malawi National LIMS (NLI
 
 ## Setup and Configuration
 
-# CouchDB
+### CouchDB
 + Configure SSL
 + Create user account for accessing NLIMS database.  This account will be provided to NLIMS application and Mirth.
 
-# Mirth Connect
+### Mirth Connect
 + Load default channels available from NLIMS github repository - configure them with correct IP address, urls, username, password for connectivity with CouchDb
 
 ## Connecting to the NLIMS
