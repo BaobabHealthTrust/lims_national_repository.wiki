@@ -55,3 +55,59 @@ This manual details the requirements and setup for the Malawi National LIMS (NLI
 
 
 ## Connecting to the NLIMS
+
+The NLIMS has a web-based API for interacting with the system.  The API is accessed using standard HL7 v2.5 messaging or via JSON messaging. The NLIMS has an individual API function for:
++ Creating a record in the NLIMS e.g., laboratory orders
++ Updating a record in the NLIMS e.g., updating an order or providing the results for orders
++ Querying for a record in the NLIMS using a National Patient ID e.g., getting the status of a lab order or retrieving results
++ Querying for a record in the NLIMS using sample tracking id
+
+### Creating a record in the NLIMS
+
+Example HL7 message
+> MSH|^~&||Kamuzu Central Hospital^^||Kamuzu Central Hospital^^|20161018121646||OML^O21^OML_O21|20161018121646|T|2.5
+> PID|1||~^^^^^^|| Banda^Gift ^||19840715000000|M||||||||||
+> ORC|||||||||20161018121646|^ Munthali^Dr ^|||^Skin^^^^^^^||||||||Kamuzu Central Hospital^^^^^^^|^^Lilongwe^^^^^
+> TQ1|1||||||||^^^
+> SPM|1|||^Ascitic Fluid
+> OBR|1|||^MC&S^|Stat||20161018000000|||||||20161018121646||^ Munthali^Dr ^|||||||||F| 
+> NTE|1|P|Drawn
+> OBR|2|||^Sterile Fluid Analysis^|Stat||20161018000000|||||||20161018121646||^ Munthali^Dr ^|||||||||F| 
+> NTE|2|P|Drawn
+
+Example JSON message
+
+
+
+### Updating a record in the NLIMS
+
+> {
+>   "_id": "XKCH16AE049",
+>   "sample_status": "specimen-accepted",
+>   "results": {
+>     "TB Tests": {
+>       "test_status": "completed",
+>       "remarks": "",
+>       "datetime_started": "2016-10-14 13:34:14",
+>       "datetime_completed": "2016-10-18 13:33:03",
+>       "who_updated": {
+>         "first_name": "LIMS",
+>         "last_name": "Administrator",
+>         "ID_number": "1"
+>       },
+>       "results": {
+>         "Macro exam": "Clotted ",
+>         "Smear microscopy result": "+++ ",
+>         "Gene Xpert MTB": "POSITIVE ",
+>         "Gene Xpert RIF Resistance": "",
+>         "HIV Status": "Reactive ",
+>         "Reason For Testing": "Diagnosis ",
+>         "Indication for GeneXpert Test": "New presumptive TB-smear Neg.HIV Pos "
+>       }
+>     }
+>   }
+> }
+
+### Querying for a record in the NLIMS using a NPID
+
+### Querying for a record in the NLIMS using sample tracking id
