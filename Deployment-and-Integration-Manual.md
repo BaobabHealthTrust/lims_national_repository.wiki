@@ -75,12 +75,13 @@ Example HL7 message
 > OBR|2|||^Sterile Fluid Analysis^|Stat||20161018000000|||||||20161018121646||^ Munthali^Dr ^|||||||||F| 
 > NTE|2|P|Drawn
 
-Example JSON message
+
 
 
 
 ### Updating a record in the NLIMS
 
+via HTTP PUT
 > {
 >   "_id": "XKCH16AE049",
 >   "sample_status": "specimen-accepted",
