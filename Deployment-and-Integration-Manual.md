@@ -75,8 +75,25 @@ Example HL7 message
 > OBR|2|||^Sterile Fluid Analysis^|Stat||20161018000000|||||||20161018121646||^ Munthali^Dr ^|||||||||F| 
 > NTE|2|P|Drawn
 
-
-
+Example JSON via HTTP POST
+> {
+>   "_id": "XKCH16AJ003",
+>   "sample_status": "specimen-not-collected",
+>   "results": {
+>     "Cross-match": {
+>       "test_status": "pending",
+>       "remarks": "",
+>       "datetime_started": null,
+>       "datetime_completed": null,
+>       "who_updated": {
+>         "first_name": "LIMS",
+>         "last_name": "Administrator",
+>         "ID_number": "1"
+>       },
+>       "results": []
+>     }
+>   }
+> }
 
 
 ### Updating a record in the NLIMS
