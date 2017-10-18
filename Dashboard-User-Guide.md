@@ -7,7 +7,6 @@ The NLIMS Dashboard has several main views:
 * Admin - Administrative functions for managing the NLIMS
 
 **Data Validations**
-![](https://espinoj.github.io/docs/images/nlims_validations.png)
 ![](https://espinoj.github.io/docs/images/nlims_validations2.png)
 ![](https://espinoj.github.io/docs/images/list_of_errors_missing_npid.png)
 
