@@ -7,11 +7,12 @@ The NLIMS Dashboard has several main views:
 * Admin - Administrative functions for managing the NLIMS
 
 **Data Validations**
+This view displays the number of messages that are failing various data validations in the system.  It can be used to determine if specific NLIMS data input sources have become out of specification.  
+
 ![](https://espinoj.github.io/docs/images/nlims_validations2.png)
 ![](https://espinoj.github.io/docs/images/list_of_errors_missing_npid.png)
 
-This view displays the number of messages that are failing various data validations in the system.  It can be used to determine if specific NLIMS data input sources have become out of specification.  
-
 **Reports**
+This view provides custom reports.
 ![](https://espinoj.github.io/docs/images/reports_section.png)
 
